@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "WebFetch(domain:tailwindui.com)",
+      "WebFetch(domain:www.alfdesigngroup.com)"
+    ]
+  }
+}
